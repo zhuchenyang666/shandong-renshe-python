@@ -1,0 +1,37 @@
+# Python environments, caches, and build output
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+/build/
+/dist/
+*.egg-info/
+
+# Local editor and OS files
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Local configuration, credentials, and logs
+.env
+.env.*
+!.env.example
+/secrets/
+*.key
+*.p12
+*.pfx
+*.log
+
+# Original integration documents supplied by the partner
+/doc/*.docx
+
+# Tests are kept locally only
+tests/
+
+# Local working notes and memory
+.workbuddy/
