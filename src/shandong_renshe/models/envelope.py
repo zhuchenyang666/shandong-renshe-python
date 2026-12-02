@@ -30,6 +30,7 @@ BUS_ERROR_CODE_RE = re.compile(r"E\d{6}")
 
 def _to_str(value: object) -> object:
     """有些实现会把 errflag / resStatus 当数字返回，统一转成字符串再校验。"""
+
     if isinstance(value, bool):  # bool 是 int 子类，先挡掉
         raise ValueError("布尔值不能作为状态字段")
     if isinstance(value, int):

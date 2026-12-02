@@ -54,6 +54,7 @@ class ApiCode(StrEnum):
     CA_CERT = "150-0257"  # 获取CA证书信息
     CA_BATCH_UPLOAD = "150-0258"  # CA报盘文件上传
     CA_BATCH_RESULT = "150-0259"  # CA回盘文件获取
+    
 
 
 class ResStatus(StrEnum):
