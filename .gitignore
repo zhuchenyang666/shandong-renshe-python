@@ -29,7 +29,7 @@ Thumbs.db
 
 # Original integration documents supplied by the partner
 /doc/*.docx
-
+docs
 # Tests are kept locally only
 tests/
 
