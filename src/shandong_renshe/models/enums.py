@@ -1,6 +1,6 @@
 """接口文档里的代码表。
 
-值直接对齐平台报文，不做大小写规范化——卡商编号 869B 这类含字母的编号
+值直接对齐平台报文，不做大小写规范化——卡商编号 8653 这类含字母的编号
 如果被转成小写，平台会判为非法。
 """
 
@@ -34,7 +34,7 @@ class City(StrEnum):
 
 
 class KS(StrEnum):
-    """卡商编号 ksbh：4 位，允许字母（东港为 869B）。"""
+    """卡商编号 ：4 位，允许字母（恒宝为 8653）"""
 
     CHUTIANLONG = "8684"
     DESHENG = "8649"
@@ -47,14 +47,13 @@ class KS(StrEnum):
 
 
 class ApiCode(StrEnum):
-    """接口编号 apiCode，即平台信封里的服务编码。"""
+    """接口编号 apiCode，即平台信封里的服务编码"""
 
     APP_MASTER_KEY = "150-0254"  # 加密机 取应用主控密钥
     SECURITY_DOMAIN_KEY = "150-0255"  # 加密机 取安全域密钥
     CA_CERT = "150-0257"  # 获取CA证书信息
     CA_BATCH_UPLOAD = "150-0258"  # CA报盘文件上传
     CA_BATCH_RESULT = "150-0259"  # CA回盘文件获取
-    
 
 
 class ResStatus(StrEnum):

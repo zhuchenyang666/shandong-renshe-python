@@ -22,6 +22,7 @@ Thumbs.db
 .env.*
 !.env.example
 /secrets/
+/.req_id/
 *.key
 *.p12
 *.pfx
@@ -29,7 +30,7 @@ Thumbs.db
 
 # Original integration documents supplied by the partner
 /doc/*.docx
-docs
+docs/*.doc
 # Tests are kept locally only
 tests/
 

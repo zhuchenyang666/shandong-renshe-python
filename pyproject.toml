@@ -8,6 +8,9 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "cryptokit>=0.1.0",
+    "httpx>=0.28,<1",
+    "uvicorn>=0.30",
     "fastapi>=0.165.0",
     "pydantic>=2.10",
 ]
@@ -19,12 +22,14 @@ build-backend = "uv_build"
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
-    "cryptokit>=0.1.0",
 ]
 
 [tool.uv.sources]
 # 走 git 标签依赖，任何机器 clone 本项目后 uv sync 即可复现，无需同级目录。
-# 仅用于对照/自测；若将来线上也要调用，把它从 dev 组移到 dependencies。
+# V1.1 运行时直接使用 SM4Crypto 和 sm3。
 # 升级算法：cryptokit 仓库改完 → 提交推 main → 打新 tag → 这里改 tag 号 →
 #           uv lock --upgrade-package cryptokit && uv sync
 cryptokit = { git = "https://github.com/zhuchenyang666/cryptokit-python.git", tag = "v0.1.0" }
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
